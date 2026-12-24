@@ -1,0 +1,7 @@
+{
+  "name":"locale-guard-ro","version":"0.1.0","type":"module",
+  "description":"Check JSON translations for structural drift, placeholders and legacy Romanian glyphs",
+  "license":"MIT","engines":{"node":">=20"},
+  "bin":{"locale-guard-ro":"./check.js"},
+  "scripts":{"test":"node --test"}
+}
